@@ -12,7 +12,16 @@ const config: Config = {
   ],
   theme: {
   	extend: {
+  		fontFamily: {
+  			sans: ['var(--font-noto-sans-jp)', 'sans-serif']
+  		},
   		colors: {
+  			line: {
+  				DEFAULT: 'hsl(var(--line))',
+  				foreground: 'hsl(var(--line-foreground))'
+  			},
+  			'soft-blue': 'hsl(var(--soft-blue))',
+  			'soft-green': 'hsl(var(--soft-green))',
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
